@@ -1,0 +1,87 @@
+
+ATI TECHNOLOGIES INC.
+Software License Agreement
+
+
+By using this Software you acknowledge that you have read, understood and
+agree to abide by the terms and conditions of this Software License
+Agreement ("Agreement").  If you do not agree with the terms of this
+Agreement, promptly return this Software unused along with the package and
+accompanying items (including related written materials and binders or
+other containers).
+
+
+SOFTWARE LICENSE
+
+This is a legal agreement between you (either an individual or an entity)
+and ATI Technologies Inc. ("ATI") that sets forth the license terms and
+conditions for using the enclosed Software ("Software").
+
+You acknowledge that the Software is copyrighted by ATI or its suppliers,
+including Microsoft Corporation, and is protected under United States
+copyright laws as well as international treaty provisions.  The Software
+contains trade secret information.  You must treat the Software as you
+would any other copyrighted and confidential material.  ATI and its
+suppliers, including Microsoft Corporation, retain title and ownership
+of the Software.
+
+You may not decompile, disassemble or reverse-engineer the binary portions
+of the Software.
+
+You may only use this software in conjunction with ATI products.
+
+You are granted a non-exclusive license to use the Software on a single
+personal computer, but only with Microsoft operating system products.  In
+this agreement, the term "use" means loading the Software into RAM, as well
+as installing it onto a hard disk or other storage device.  You may make
+one copy of the Software solely for archival purposes.  You may transfer
+the Software to a replacement personal computer provided that all of the
+Software is permanently deleted from the original personal computer and its
+hard drive or other storage device.  You may not make copies of any
+documentation accompanying this Software.
+
+Other than for solely archival purposes, you may not use the Software on or
+from another computer, or lend, rent, lease, time-share, or otherwise
+transfer the Software to another computer user or to a third party, or
+otherwise transfer the license granted in this Agreement without written
+permission from ATI.  Any such additional use of the Software is also
+subject to ATI's then prevailing fees therefor.  If you fail to comply with
+any of the terms or conditions of this Agreement, this license will be
+automatically terminated.
+
+In the event of any expiration or termination of this Agreement: (1) you
+shall immediately return to ATI, or destroy, all copies of all or any
+portion of the Software, and any related documentation, and (2) the
+provisions of this Agreement which protect the copyright of ATI in the
+Software will continue in force until all such copies or portions have
+been returned or destroyed, but you are obligated indefinitely to not use
+or disclose or permit others to use any trade secret or confidential
+information contained in the Software.
+
+
+LIMITED LIABILITY
+
+The Software and documentation are licensed "AS IS".
+
+You assume responsibility for the selection of the Software to achieve your
+intended results, and for the installation, use and needs obtained from the
+Software.  OTHER THAN THE EXPRESS LIMITED WARRANTY GIVEN BELOW, ATI
+DISCLAIMS ANY REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, WITH
+REGARD TO THE SOFTWARE AND DOCUMENTATION, INCLUDING BUT NOT LIMITED TO THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+ATI shall not be liable for errors or omissions contained in the Software
+or related documentation, any interruption of service, loss or interruption
+of business, or anticipatory profits and/or for incidental or consequential
+damages in connection with the furnishing, performance or use of the
+Software and related documentation.
+
+You agree that this is the complete and exclusive statement of the
+Agreement between you and ATI which supersedes any proposal or prior
+agreement, oral or written and any other communications between us
+regarding the subject matter of this Agreement.  This Agreement shall be
+interpreted and governed by the laws of the Commonwealth of Massachusetts
+except the laws which govern copyrights.  If any provision of this
+Agreement is found unenforceable, the remaining provisions of this
+Agreement shall remain valid and enforceable and shall be construed to give
+effect to the parties' intent.
