@@ -2,7 +2,7 @@
 
 Private build dependency for applications that load ATI 3D CIF at runtime.
 The include directory contains the original ati3dcif.h revision 2.41.
-The import library, drivers, sample applications and assets are excluded.
+The 4.1 import library, drivers, sample applications and assets are excluded.
 
 ## Use with CIFCore
 
@@ -20,10 +20,16 @@ out of application release archives.
 
 ## Verification
 
-Pushes to main and manual runs check the contents of include and notices
+Pushes to main and manual runs check the contents of include, lib and notices
 against files.sha256. The workflow does not upload artifacts.
 
 ## Source
 
 The header and [license notice](notices/LICENSE.TXT) are byte copies from
 the ATI 3D Rage Pro SDK 4.1 distribution. Keep this repository private.
+
+## Earlier CIF interface
+
+The 1997 BRender ATI driver includes revision 2.28 and its import library. Use `include/cif/2.28` with `lib/cif/2.28/win32`. Run `ci/test.cmd` with VC6-SP6 alongside this checkout to link the ATI3DCIF_Init probe. The default include path remains at 2.41.
+
+- [4e319d61ee.zip](https://github.com/foone/BRender-1997/tree/4e319d61ee474cc5536ef52fe254c2d327d5ea98) SHA-256 `8c856f75646156b3ef8e8b9c3e7f7a73b68481b87e7ecf9a0c22cf5c2af6aa43`
