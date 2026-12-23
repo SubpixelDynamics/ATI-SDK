@@ -33,3 +33,9 @@ the ATI 3D Rage Pro SDK 4.1 distribution. Keep this repository private.
 The 1997 BRender ATI driver includes revision 2.28 and its import library. Use `include/cif/2.28` with `lib/cif/2.28/win32`. Run `ci/test.cmd` with VC6-SP6 alongside this checkout to link the ATI3DCIF_Init probe. The default include path remains at 2.41.
 
 - [4e319d61ee.zip](https://github.com/foone/BRender-1997/tree/4e319d61ee474cc5536ef52fe254c2d327d5ea98) SHA-256 `8c856f75646156b3ef8e8b9c3e7f7a73b68481b87e7ecf9a0c22cf5c2af6aa43`
+
+## Early ATI CIF headers
+
+[WIPESRC.7z](https://archive.org/details/wipeout-source-code) (SHA-1 df17aaf13e5fad0c659ce05c88e95b950945f3f9) contains the paired 2.6 header and import library in WIPESRC/WIN95/TEMOP/INC and LIB. The 2.11 header is from WIPESRC/WIN95. The [Unreal archive](https://archive.org/details/unreal-src-part1) supplies the unversioned header from v0.82. That label identifies the game build. The v0.83, v0.84a, v0.86x and v0.867 copies match it.
+
+Run ci/test.cmd in a VC6 environment. Only 2.6 has a matching library here.
