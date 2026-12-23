@@ -5,6 +5,44 @@ bec089e60a8947f61bf7de166de7bb8591a40e64a4dc1acf540cff21e78f5fbe  include/cif/2.
 4643c79092cc5416bdca69d1b88b334dc5ce14466736e6f91e412938a76f742f  include/cif/unreal-0.82/ati3dcif.h
 58dbd0b07cf9ff121d8a54d6e772b70e3e43c0d3ea555ef8a96ccfed1f668747  include/opengl/gpg2/glATI.h
 a86bd3829dd4f502ebe78cf65f25b50329183429f87d3dd089eed85374b8605f  include/opengl/gpg2/wglATI.h
+cc8cda7ac3590f4a31803506723a77c94d2a71e76097740ed580baefe3cb63eb  include/rave/1998-10/QD3DAcceleration.h
+3c5189235b715e045a77e2fddffb921fce529cf46667ae0cd7f738a18db5694b  include/rave/1998-10/RAVE.h
+0fc880e5f78afd19d0c4424248377c57319850061869c8ddd08f8c4b947679b8  include/rave/1998-10/RAVE_system.h
+6188e111a4f4b492584a91eab8004e2a4b4efeec6bf386295e67bd7d1ab02d43  include/rave/1998-10/background/atimem.h
+ce8e99e89539939b007de5ceb7eaac55252a3e1de179037b00f82017e4184a6b  include/rave/1998-10/boxtex/ATIRave.h
+387eadf12f3cf7212aa2227b7c2c461b2a47410749f896f43e15285a174361ff  include/rave/1998-10/boxtex/gl.h
+8ca083e26105e536084dd0864b4702c1a60a58a1f7e2869c5387647659246ca4  include/rave/1998-10/strip-sprite/ATIRave.h
+387eadf12f3cf7212aa2227b7c2c461b2a47410749f896f43e15285a174361ff  include/rave/1998-10/strip-sprite/gl.h
 0d39dfe019c740a5f5acf96302972b5c4ecd0612861e80bc20ff14e7e2e2a606  lib/cif/2.28/win32/ati3dcif.lib
 0b39605436fd5fd1d849b31cb9824608555175c585d371fd6607b20414001765  lib/cif/2.6/win32/ati3dcif.lib
+5a84c455f00ff9ca63592689bf8480a2f44512b61eb9329eac123b434598fb11  lib/rave/1998-10/mac-ppc/QuickDraw-3D-IR.bin
+73536aef018e1ee34b9bd41dcdade10a0db14c330a5e8693e47412eb52d3e939  lib/rave/1998-10/mac-ppc/QuickDraw-3D-RAVE.bin
+5a54757a0fa95aa91a83c770cbb78509f003491fe8338d49daaa7c57f0feba8a  lib/rave/1998-10/mac-ppc/QuickDraw-3D-Viewer.bin
+0538b909b8fa0951152319868db4b258703439b657b7276608723340923b4516  lib/rave/1998-10/mac-ppc/QuickDraw-3D.bin
 137942bb257b08f571fbdaeeb4cf0917e65e7c058f28394f6314f98cd35fbc84  notices/LICENSE.TXT
+30efc37ea31b03b912b3a561b903d51210b85d785b8f615d2b00a3efd34f3673  reference/rave/1998-10/ReadMe.txt
+204452327c782529db296a4ff3933e594f6bf6e5c2584d476a73cb9dbebb134d  reference/rave/1998-10/doc/ATI 3D White Paper
+6ecbc09d335292b3b2359b4c61b18affc8cbb7252b2b94b9357fa464ec089e3d  reference/rave/1998-10/doc/ATIRAVE.technote
+a61dc6c10eb74c279b429b3067ba3122bd29c1124a9bf595ad5f3a0e9093f5a0  reference/rave/1998-10/samples/QD3D Tests/BackGround (ATI)/BackGroundShell.c
+3959e708b878148f89221036f47a30812e1b6e9e1a477d50472660e8eca9e3cc  reference/rave/1998-10/samples/QD3D Tests/BackGround (ATI)/BackGroundShell.h
+119080456a41d8670c9213f69df8166d2927ec2ada3028481e1ffce815e01b83  reference/rave/1998-10/samples/QD3D Tests/BackGround (ATI)/BackGroundSupport.c
+b0792e1cd009336a9e30b38b95dac1f6730d3d83a41f24bc035307eabf8260b4  reference/rave/1998-10/samples/QD3D Tests/BackGround (ATI)/BackGroundSupport.h
+c5ed99d2a3db440fd64bb663d5a494d5f829abe0212d6e867f37f0190e83865b  reference/rave/1998-10/samples/QD3D Tests/BackGround (Original)/BackGroundShell.c
+3959e708b878148f89221036f47a30812e1b6e9e1a477d50472660e8eca9e3cc  reference/rave/1998-10/samples/QD3D Tests/BackGround (Original)/BackGroundShell.h
+2c1c1581de2e3b48450584e3cd074b82eac88ea0cc92b57ac8eaf5406ecccddf  reference/rave/1998-10/samples/QD3D Tests/BackGround (Original)/BackGroundSupport.c
+b0792e1cd009336a9e30b38b95dac1f6730d3d83a41f24bc035307eabf8260b4  reference/rave/1998-10/samples/QD3D Tests/BackGround (Original)/BackGroundSupport.h
+7f5b9b9776b0ffb5eeb7e1d89ff45fb0a4ae6e7c5c6e01ab75e637b4043c4bfd  reference/rave/1998-10/samples/QD3D Tests/BoxTex (ATI)/inc/BoxTex3DSupport.h
+46b18c8c8d427c2edd00977ea4ef0a5c9e6418c452276ed153db0ab3ab842c65  reference/rave/1998-10/samples/QD3D Tests/BoxTex (ATI)/inc/BoxTexShell.h
+dd88f448fbaa95588e17fb07ffb6ecb4fdcda28a65ce2d2d0a877540c09062ff  reference/rave/1998-10/samples/QD3D Tests/BoxTex (ATI)/inc/Textures.h
+0ded627702a8f00aaaba055ec0f71690781827b63f17191c1854b2369109417e  reference/rave/1998-10/samples/QD3D Tests/BoxTex (ATI)/src/BoxTex3DSupport.c
+c6fdc5497875d874e17f997bb598419701389035893e775be4c1491bf5698b62  reference/rave/1998-10/samples/QD3D Tests/BoxTex (ATI)/src/BoxTexShell.c
+05b748f8001da86172a09d98561a594d69cd953907001b15b113354f2121f379  reference/rave/1998-10/samples/QD3D Tests/BoxTex (ATI)/src/Textures.c
+e3bac672b4b339c6d53ad4800bc3aed36db26f2e68db9819ac5207bb2dead287  reference/rave/1998-10/samples/QD3D Tests/CommonSample/MyErrorHandler.c
+f8bd997ea0422bc94a30f5fec3ea433fe9425d835aa0ee15a88beb830145e21b  reference/rave/1998-10/samples/QD3D Tests/CommonSample/MyErrorHandler.h
+84994c00e402200452145ec77243c75d59435fb0affd4d8ab5ada76628f1bb29  reference/rave/1998-10/samples/QD3D Tests/CommonSample/fileStuff.c
+fbb4365fc0bcb685d89db5dcf5e0a253931cc67dda1d994a60e830ba57c643e4  reference/rave/1998-10/samples/QD3D Tests/CommonSample/fileStuff.h
+cc6b1fb05f24c62f2a41b305ad0e1a3bf59dc2834a426f640960a2c5d89f5ab1  reference/rave/1998-10/samples/RAVEcache/RAVEcache.cpp
+9ac336b39e247c39e33473c4601e5f9ae13d01266fbca7989ff20c5a6d1f049b  reference/rave/1998-10/samples/Sprite/src/sprite.cpp
+2db6fe8e0557e8c19c939f2dce1f726d017f513420a03b5b208182e2f3a22372  reference/rave/1998-10/samples/Strip Test/inc/macros.h
+d554a6c6a7518ec87d3d05beca27d96aad9f86c94b0c85a5d2ebf8898cda2966  reference/rave/1998-10/samples/Strip Test/inc/matrix.h
+4fee820ac2a05e4f3425fb5407993a175586cae71dd9d812494d529d9769275f  reference/rave/1998-10/samples/Strip Test/src/strip.cpp

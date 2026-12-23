@@ -49,3 +49,13 @@ Run ci/test.cmd in a VC6 environment. Only 2.6 has a matching library here.
 Include windows.h and GL/gl.h before these headers. The vendor notes distinguish Rage 128 and Radeon support by extension. Query support on the current driver before calling extension functions. The VC6 probe links against opengl32.lib when the sibling OpenGL-SDK checkout is present and always checks types for GL_ARB_multitexture and WGL_ARB_extensions_string. It does not run a graphics context.
 
 GameProgrammingGems2.iso SHA-256 329b43160d326b9251043fdb1fea054723828e6cc8e81fb7108a60512b165ebf
+
+## ATI RAVE SDK for Macintosh
+
+[Headers](include/rave/1998-10/) · [PowerPC libraries](lib/rave/1998-10/mac-ppc/) · [Notes and sample source](reference/rave/1998-10/)
+
+Apple's [Fall 1998 Developer Connection Game Toolkit](https://discmaster.textfiles.com/browse/31920/Disc.iso/SDKs/Third%20Party%20SDKs/ATI%20RAVE%20SDK) includes the ATI RAVE SDK. The folder date follows the October 6, 1998 revision in the README. QuickDraw 3D 1.5.4 is the bundled dependency. ATI's technical note discusses Rage II and Rage Pro. This is a classic Mac OS API.
+
+Use the common RAVE headers with the matching sample subdirectory. Strip Test and Sprite share one ATIRave.h, while BoxTex has a distinct variant. The four MacBinary files preserve the original names, PowerPC code and resource forks. Decode them on a fork-aware filesystem before use. The verifier checks hashes, header CRCs, fork bounds and PEF architecture. No Macintosh build or hardware run has been performed.
+
+The reference tree contains the selected source files and developer documents. Project files, images, sample binaries and resource files are excluded. The staged sources are references and require the original sample layout and Macintosh development tools to build.
