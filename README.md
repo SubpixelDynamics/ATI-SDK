@@ -46,6 +46,10 @@ Run ci/test.cmd in a VC6 environment. Only 2.6 has a matching library here.
 
 [include/opengl/gpg2](include/opengl/gpg2/) contains the original glATI.h and wglATI.h from SourceCode/05 Graphics Display/03 Ginsburg/Include on the [Game Programming Gems 2 disc](https://archive.org/details/game-programming-gems-2-disk-iso). The ISO timestamps are October 2 and September 18, 2000 respectively. The label identifies the source collection. The December 2000 Radeon SDK distribution remains unverified.
 
+[The Radeon DOT3 sample](reference/opengl/gpg2/) preserves Ginsburg's source, VC6 project, resource script and readme from the same chapter. Its two ATI headers live under include/opengl/gpg2. The compiled demo, IDE state, icon, models and textures are excluded.
+
+Run [ci/dot3.cmd](ci/dot3.cmd) with sibling VC6-SP6, OpenGL-SDK and NVIDIA-SDK checkouts for a Win32 compile and link check. It uses OpenGL 1.1, GLU and the GLUT files from NVSDK 5.1. The chapter lacks Extension.h, so the script generates an empty build-only header. It skips Windows resources and does not run the sample.
+
 Include windows.h and GL/gl.h before these headers. The vendor notes distinguish Rage 128 and Radeon support by extension. Query support on the current driver before calling extension functions. The VC6 probe links against opengl32.lib when the sibling OpenGL-SDK checkout is present and always checks types for GL_ARB_multitexture and WGL_ARB_extensions_string. It does not run a graphics context.
 
 GameProgrammingGems2.iso SHA-256 329b43160d326b9251043fdb1fea054723828e6cc8e81fb7108a60512b165ebf
