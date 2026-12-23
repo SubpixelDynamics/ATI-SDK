@@ -1,4 +1,6 @@
-# ATI 3D Rage Pro SDK 4.1
+# ATI graphics development files
+
+## ATI 3D Rage Pro SDK 4.1
 
 Private build dependency for applications that load ATI 3D CIF at runtime.
 The include directory contains the original ati3dcif.h revision 2.41.
@@ -39,3 +41,11 @@ The 1997 BRender ATI driver includes revision 2.28 and its import library. Use `
 [WIPESRC.7z](https://archive.org/details/wipeout-source-code) (SHA-1 df17aaf13e5fad0c659ce05c88e95b950945f3f9) contains the paired 2.6 header and import library in WIPESRC/WIN95/TEMOP/INC and LIB. The 2.11 header is from WIPESRC/WIN95. The [Unreal archive](https://archive.org/details/unreal-src-part1) supplies the unversioned header from v0.82. That label identifies the game build. The v0.83, v0.84a, v0.86x and v0.867 copies match it.
 
 Run ci/test.cmd in a VC6 environment. Only 2.6 has a matching library here.
+
+## ATI OpenGL extensions for Rage 128 and Radeon
+
+[include/opengl/gpg2](include/opengl/gpg2/) contains the original glATI.h and wglATI.h from SourceCode/05 Graphics Display/03 Ginsburg/Include on the [Game Programming Gems 2 disc](https://archive.org/details/game-programming-gems-2-disk-iso). The ISO timestamps are October 2 and September 18, 2000 respectively. The label identifies the source collection. The December 2000 Radeon SDK distribution remains unverified.
+
+Include windows.h and GL/gl.h before these headers. The vendor notes distinguish Rage 128 and Radeon support by extension. Query support on the current driver before calling extension functions. The VC6 probe links against opengl32.lib when the sibling OpenGL-SDK checkout is present and always checks types for GL_ARB_multitexture and WGL_ARB_extensions_string. It does not run a graphics context.
+
+GameProgrammingGems2.iso SHA-256 329b43160d326b9251043fdb1fea054723828e6cc8e81fb7108a60512b165ebf

@@ -9,6 +9,10 @@ cl /nologo /LD /ML /O2 /DWIN32 /Iinclude\cif\2.6 ci\cif-early.cpp /Fobuild\early
 for %%V in (2.11 unreal-0.82) do (
     cl /nologo /ML /c /DWIN32 /Iinclude\cif\%%V /Fobuild\%%V.obj ci\cif-early.cpp || goto fail
 )
+cl /nologo /c /ML /O2 /DWIN32 /Iinclude\opengl\gpg2 ci\ati-gl.cpp /Fobuild\ati-gl.obj || goto fail
+if exist "..\OpenGL-SDK\lib\opengl\1.1\win32\opengl32.lib" (
+    link /nologo /dll /machine:I386 /out:build\ati-gl.dll build\ati-gl.obj "..\OpenGL-SDK\lib\opengl\1.1\win32\opengl32.lib" || goto fail
+)
 popd
 exit /b 0
 :fail
